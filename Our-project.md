@@ -24,9 +24,9 @@ GraphAlgo functions:
 > * plot_graph
 
 ### How we implemented our algorithms:
-* shortest_path:
-* TSP:
-* centerPoint:
+* [shortest path:](https://en.wikipedia.org/wiki/Dijkstra's_algorithm)
+* [TSP:](https://en.wikipedia.org/wiki/Travelling_salesman_problem)
+* [Center point of graph:](https://en.wikipedia.org/wiki/Graph_center)
 
 ### In order to run our code:
 Download the codes to your Python coding environment. In addition, if interested, download the attached JSON files in my repository.
