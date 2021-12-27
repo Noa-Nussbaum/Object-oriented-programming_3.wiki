@@ -30,5 +30,3 @@ _GraphAlgo functions_:
 Download the codes to your Python coding environment. In addition, if interested, download the attached JSON files in my repository.
 One must then upload the graph one is interested in using and copy its path. Create a new GraphAlgo() object and then upload the relevant JSON file using the load_from_json functions in GraphAlgo. Run the functions.
 
-
-[Attached is the link to the full assignment](https://github.com/benmoshe/OOP_2021/tree/main/Assignments/Ex3)
