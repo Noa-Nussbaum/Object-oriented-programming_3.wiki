@@ -1,6 +1,12 @@
-## **Code structure:**
+# **⇑ Code structure: ⇓**
 
-DiGraph functions:
+
+[Attached is the link to the full assignment](https://github.com/benmoshe/OOP_2021/tree/main/Assignments/Ex3)
+
+***
+
+
+_DiGraph functions_:
 
 > * v_size 
 > * e_size
@@ -13,7 +19,7 @@ DiGraph functions:
 > * remove_node
 > * remove_edge
 
-GraphAlgo functions:
+_GraphAlgo functions_:
 
 > * get_graph
 > * load_from_json
@@ -24,9 +30,11 @@ GraphAlgo functions:
 > * plot_graph
 
 ### How we implemented our algorithms:
-* [shortest path:](https://en.wikipedia.org/wiki/Dijkstra's_algorithm)
-* [TSP:](https://en.wikipedia.org/wiki/Travelling_salesman_problem)
-* [Center point of graph:](https://en.wikipedia.org/wiki/Graph_center)
+⇒ [Shortest path:](https://en.wikipedia.org/wiki/Dijkstra's_algorithm)
+
+⇒ [TSP:](https://en.wikipedia.org/wiki/Travelling_salesman_problem)
+
+⇒ [Center point of graph:](https://en.wikipedia.org/wiki/Graph_center)
 
 ### In order to run our code:
 Download the codes to your Python coding environment. In addition, if interested, download the attached JSON files in my repository.
